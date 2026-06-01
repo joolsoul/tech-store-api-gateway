@@ -1,0 +1,6 @@
+services:
+  auth-url: http://auth-service:8081
+  catalog-url: http://catalog-service:8082
+  user-url: http://user-service:8083
+  order-url: http://order-service:8084
+  recommendation-url: http://recommendation-service:8085

@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      default-filters:
+        - DedupeResponseHeader=Access-Control-Allow-Origin Access-Control-Allow-Credentials, RETAIN_UNIQUE
+
+jwt:
+  secret: dGVjaC1zdG9yZS1zZWNyZXQta2V5LXdoaWNoLWlzLWxvbmctZW5vdWdoLWZvci1obWFjLXNoYTI1Ng==
+
+services:
+  auth-url: http://localhost:8081
+  catalog-url: http://localhost:8082
+  user-url: http://localhost:8083
+  order-url: http://localhost:8084
+  recommendation-url: http://localhost:8085
